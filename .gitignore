@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Files and Folder to ignore
+test_1.ipynb
+test.ipynb
+finetune01_try01.ipynb
+finetune01_try01_fixed.ipynb
+wandb/
+Dataset/
+.ipynb_checkpoints/
+medvaultlog/
